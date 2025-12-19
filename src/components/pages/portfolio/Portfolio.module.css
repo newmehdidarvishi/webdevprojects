@@ -1,0 +1,294 @@
+/* Portfolio.module.css */
+.portfolio {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.backButton:hover {
+  color: #0070f3;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #666;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filterButton {
+  padding: 8px 20px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filterButton.active {
+  background: #0070f3;
+  color: white;
+  border-color: #0070f3;
+}
+
+.filterButton:hover {
+  border-color: #0070f3;
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+@media (min-width: 768px) {
+  .projectsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.projectCard {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projectCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.projectImage {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.projectImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.projectCategory {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.projectContent {
+  padding: 25px;
+}
+
+.projectTitle {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.projectDescription {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.techTag {
+  background: #f0f7ff;
+  color: #0070f3;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.projectMeta {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.metaItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.metaLabel {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+.metaValue {
+  font-weight: 500;
+}
+
+.projectActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.viewDetailsButton {
+  padding: 10px 25px;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.viewDetailsButton:hover {
+  background: #0056cc;
+}
+
+.links {
+  display: flex;
+  gap: 15px;
+}
+
+.linkButton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.linkButton:hover {
+  color: #0070f3;
+}
+/* Add these styles to your existing Portfolio.module.css */
+
+.filterInfo {
+  color: #666;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.filterCount {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 2px 8px;
+  margin-left: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.noResults {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  margin: 40px 0;
+}
+
+.noResults h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.noResults p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.clearFilterButton {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.clearFilterButton:hover {
+  background: #0056b3;
+}
+
+.projectTags {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.projectTag {
+  background: rgba(0, 123, 255, 0.9);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Existing filter button styles - update if needed */
+.filterButton {
+  padding: 8px 20px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.filterButton:hover {
+  border-color: #007bff;
+  background: #f8f9fa;
+}
+
+.filterButton.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
