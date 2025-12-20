@@ -1,0 +1,429 @@
+/* Sitemap Page */
+.sitemapPage {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 2rem 0;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  
+  .headerContent {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  }
+  
+  .title {
+    font-size: 3rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1rem;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+    color: #6b7280;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .searchBox {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 50px;
+    padding: 0.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border: 2px solid #e5e7eb;
+  }
+  
+  .searchInput {
+    flex: 1;
+    border: none;
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  .searchButton {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .searchButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  }
+  
+  /* Quick Stats */
+  .quickStats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+  
+  .stat {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+  }
+  
+  .stat:hover {
+    transform: translateY(-5px);
+  }
+  
+  .statNumber {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #667eea;
+    margin-bottom: 0.5rem;
+  }
+  
+  .statLabel {
+    color: #6b7280;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  /* Sitemap Content */
+  .sitemapContent {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 3rem;
+  }
+  
+  .categorySection {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  }
+  
+  .categoryHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f3f4f6;
+  }
+  
+  .categoryTitle {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0;
+  }
+  
+  .pageCount {
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  
+  .pagesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 1rem;
+  }
+  
+  .pageCard {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: #f8fafc;
+    border: 2px solid #f1f5f9;
+    border-radius: 12px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .pageCard:hover {
+    border-color: #667eea;
+    background: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.15);
+  }
+  
+  .pageIcon {
+    font-size: 2rem;
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    color: white;
+  }
+  
+  .pageInfo {
+    flex: 1;
+  }
+  
+  .pageName {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0 0 0.25rem 0;
+  }
+  
+  .pageDescription {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin: 0;
+    line-height: 1.4;
+  }
+  
+  .pageArrow {
+    color: #9ca3af;
+    font-size: 1.2rem;
+    font-weight: 700;
+    transition: transform 0.3s ease;
+  }
+  
+  .pageCard:hover .pageArrow {
+    transform: translateX(5px);
+    color: #667eea;
+  }
+  
+  /* SEO Section */
+  .seoSection {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .seoContent {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .seoTitle {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+  }
+  
+  .seoText {
+    font-size: 1.1rem;
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+  
+  .seoFeatures {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  .feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+  }
+  
+  .featureIcon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .feature span:last-child {
+    font-weight: 600;
+    color: #374151;
+    font-size: 0.9rem;
+  }
+  
+  /* Last Updated */
+  .lastUpdated {
+    text-align: center;
+    padding: 2rem;
+    color: white;
+    font-weight: 500;
+  }
+  
+  .lastUpdated p {
+    margin: 0;
+    opacity: 0.9;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .container {
+      padding: 0 1rem;
+    }
+  
+    .title {
+      font-size: 2.5rem;
+    }
+  
+    .headerContent {
+      padding: 2rem 1rem;
+    }
+  
+    .searchBox {
+      flex-direction: column;
+      border-radius: 12px;
+      padding: 0;
+      background: transparent;
+      box-shadow: none;
+      border: none;
+    }
+  
+    .searchInput {
+      border-radius: 12px;
+      margin-bottom: 1rem;
+      border: 2px solid #e5e7eb;
+    }
+  
+    .searchButton {
+      border-radius: 12px;
+    }
+  
+    .quickStats {
+      grid-template-columns: 1fr;
+    }
+  
+    .pagesGrid {
+      grid-template-columns: 1fr;
+    }
+  
+    .categorySection {
+      padding: 1.5rem;
+    }
+  
+    .categoryHeader {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+  
+    .seoSection {
+      padding: 2rem 1.5rem;
+    }
+  
+    .seoFeatures {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .title {
+      font-size: 2rem;
+    }
+  
+    .pageCard {
+      flex-direction: column;
+      text-align: center;
+      padding: 1.5rem 1rem;
+    }
+  
+    .pageIcon {
+      width: 50px;
+      height: 50px;
+      font-size: 1.5rem;
+    }
+  
+    .seoFeatures {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  /* Animation */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .categorySection {
+    animation: fadeInUp 0.6s ease-out;
+  }
+  
+  .categorySection:nth-child(1) { animation-delay: 0.1s; }
+  .categorySection:nth-child(2) { animation-delay: 0.2s; }
+  .categorySection:nth-child(3) { animation-delay: 0.3s; }
+  .categorySection:nth-child(4) { animation-delay: 0.4s; }
+  .categorySection:nth-child(5) { animation-delay: 0.5s; }
+  .categorySection:nth-child(6) { animation-delay: 0.6s; }
+  .categorySection:nth-child(7) { animation-delay: 0.7s; }
+  
+  /* Print Styles */
+  @media print {
+    .sitemapPage {
+      background: white !important;
+    }
+    
+    .headerContent {
+      background: white !important;
+      box-shadow: none !important;
+    }
+    
+    .searchBox,
+    .quickStats,
+    .seoSection {
+      display: none;
+    }
+    
+    .categorySection {
+      box-shadow: none !important;
+      break-inside: avoid;
+    }
+    
+    .pageCard {
+      border: 1px solid #e5e7eb !important;
+    }
+  }
