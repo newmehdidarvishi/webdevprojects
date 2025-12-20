@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import styles from './Sitemap.module.css';
+import styles from './SiteMap.module.css';
 
 function Sitemap() {
   const siteStructure = {
@@ -203,5 +203,6 @@ function getPageIcon(pageName) {
 
   return icons[pageName] || '📄';
 }
+
 
 export default Sitemap;
